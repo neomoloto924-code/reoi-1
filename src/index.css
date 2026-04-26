@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --animate-breathe: breathe 3s ease-in-out infinite;
+  @keyframes breathe {
+    0%, 100% {
+      opacity: 0.3;
+      filter: blur(4px);
+    }
+    50% {
+      opacity: 0.7;
+      filter: blur(8px);
+    }
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #121212;
+  color: #E0E0E0;
+  overflow-x: hidden;
+}
+
+/* Minimalist Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
